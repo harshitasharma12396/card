@@ -206,7 +206,7 @@ export const en: Invite = {
         title: "Daughters and sons-in-law of the family",
         lines: [
           "Late Daryav & Bajrang Singh ji",
-          "Manju & Rajababu ji",
+          "Madhu & Rajababu ji",
           "Late Asha & Mohan ji",
           "Rachna & Rajesh ji",
           "Dr. Lata & Alok ji",
