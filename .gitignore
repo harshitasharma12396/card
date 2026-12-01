@@ -46,3 +46,6 @@ next-env.d.ts
 .impeccable/review/
 .impeccable/hook.cache.json
 .claude/
+
+# local backups of replaced gallery photos
+/gallery-backup/
